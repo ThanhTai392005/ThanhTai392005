@@ -1,7 +1,7 @@
 # 👋 Xin chào, mình là Phạm Nguyễn Thành Tài!
 
 ### 🎨 UI/UX Designer & Front-end Developer
-Mình là sinh viên năm 3 chuyên ngành Thiết kế đồ họa thuộc khối ngành CNTT tại Đại học Bình Dương. Sự kết hợp này giúp mình vừa có tư duy thẩm mỹ tốt để tối ưu trải nghiệm người dùng (UX/UI), vừa có nền tảng kỹ thuật vững chắc để hiện thực hóa các ý tưởng thiết kế thành sản phẩm thực tế.
+Mình là sinh viên năm 4 chuyên ngành Thiết kế đồ họa thuộc khối ngành CNTT tại Đại học Bình Dương. Sự kết hợp này giúp mình vừa có tư duy thẩm mỹ tốt để tối ưu trải nghiệm người dùng (UX/UI), vừa có nền tảng kỹ thuật vững chắc để hiện thực hóa các ý tưởng thiết kế thành sản phẩm thực tế.
 
 ---
 
